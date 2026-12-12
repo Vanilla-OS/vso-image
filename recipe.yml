@@ -158,6 +158,10 @@ stages:
         - chmod +x /usr/bin/os-shell
         - chmod +x /usr/bin/host-shell
 
+        # timezone
+        - rm /etc/localtime
+        - ln -s /run/host/etc/localtime /etc/localtime
+
     - name: cleanup
       type: shell
       commands:
